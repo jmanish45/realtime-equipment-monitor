@@ -1,0 +1,28 @@
+# Python / FastAPI backend
+backend/venv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# SQLite database (auto-generated on startup)
+*.db
+*.sqlite3
+
+# Environment variables
+.env
+.env.local
+
+# Node / React (Vite) frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
